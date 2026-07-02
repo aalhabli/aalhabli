@@ -8,7 +8,7 @@ Salesforce Architect focused on AgentOps and platform engineering. I build Sales
 
 **[iac-kubernetes-homelab](https://github.com/aalhabli/iac-kubernetes-homelab)** — A GitOps homelab built from bare metal up. Proxmox provisions the hosts, OpenTofu and Ansible declare the infrastructure, k3s runs the cluster, and ArgoCD reconciles state from Git. It doubles as a testbed for AgentOps patterns and custom Salesforce application development.
 
-**P2P lending platform** *(in development)* — A peer-to-peer lending platform that settles over the Lightning Network and is structured around interest-free (riba-free) financing. Loans bind to verified government identity, and the system tracks borrower reputation across repayment history.
+**P2P lending platform** *(in development)* — A peer-to-peer lending platform that settles over the Lightning Network and is structured around interest-free financing. Loans bind to verified government identity, and the system tracks borrower reputation across repayment history.
 
 ### Stack
 
