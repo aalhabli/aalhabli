@@ -6,6 +6,8 @@ Salesforce Architect focused on AgentOps and platform engineering. I build Sales
 
 ### Current work
 
+**[tokenzempic](https://github.com/aalhabli/tokenzempic)** — *Put your agent on a zero token diet.* An `sf` CLI plugin that reads Agentforce session traces, finds what the agent does repeatedly, and opens a PR that replaces the repeats with plain Apex and Flows — backed by parity tests that replay real sessions. Structured-trigger agents drop to zero tokens after conversion; conversational agents cut roughly 90%. Runs entirely on your machine; session logs never leave your infrastructure.
+
 **[iac-kubernetes-homelab](https://github.com/aalhabli/iac-kubernetes-homelab)** — A GitOps homelab built from bare metal up. Proxmox provisions the hosts, OpenTofu and Ansible declare the infrastructure, k3s runs the cluster, and ArgoCD reconciles state from Git. It doubles as a testbed for AgentOps patterns and custom Salesforce application development.
 
 **P2P riba-free lending platform** *(in development)* — A peer-to-peer lending platform that settles over the Lightning Network and is structured around interest-free financing. Loans bind to verified government identity, and the system tracks borrower reputation across repayment history.
